@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merger version="3"><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/Users/macmini2/Desktop/Tone Tutor/app/src/main/res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main" generated-set="main$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/Users/macmini2/Desktop/Tone Tutor/app/src/main/res"><file path="/Users/macmini2/Desktop/Tone Tutor/app/src/main/res/values/themes.xml" qualifiers=""><style name="Theme.ToneTutor" parent="Theme.Material3.DayNight.NoActionBar">
+        
+        <item name="colorPrimary">@color/md_theme_primary</item>
+        <item name="colorOnPrimary">@color/md_theme_onPrimary</item>
+        <item name="colorPrimaryContainer">@color/md_theme_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/md_theme_onPrimary_container</item>
+
+        
+        <item name="colorSecondary">@color/md_theme_secondary</item>
+        <item name="colorOnSecondary">@color/md_theme_onSecondary</item>
+        <item name="colorSecondaryContainer">@color/md_theme_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/md_theme_onSecondary_container</item>
+
+        
+        <item name="colorTertiary">@color/md_theme_tertiary</item>
+        <item name="colorOnTertiary">@color/md_theme_onTertiary</item>
+        <item name="colorTertiaryContainer">@color/md_theme_tertiary_container</item>
+        <item name="colorOnTertiaryContainer">@color/md_theme_onTertiary_container</item>
+
+        
+        <item name="colorBackground">@color/md_theme_background</item>
+        <item name="colorOnBackground">@color/md_theme_onBackground</item>
+        <item name="colorSurface">@color/md_theme_surface</item>
+        <item name="colorOnSurface">@color/md_theme_onSurface</item>
+        <item name="colorSurfaceVariant">@color/md_theme_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/md_theme_onSurface_variant</item>
+        <item name="colorInverseSurface">@color/md_theme_inverse_surface</item>
+        <item name="colorInverseOnSurface">@color/md_theme_inverse_onSurface</item>
+
+        
+        <item name="colorError">@color/md_theme_error</item>
+        <item name="colorOnError">@color/md_theme_onError</item>
+        <item name="colorErrorContainer">@color/md_theme_error_container</item>
+        <item name="colorOnErrorContainer">@color/md_theme_onError_container</item>
+
+        
+        <item name="android:statusBarColor">@color/md_theme_background</item>
+        <item name="android:navigationBarColor">@color/md_theme_background</item>
+        <item name="android:windowBackground">@color/md_theme_background</item>
+    </style></file><file path="/Users/macmini2/Desktop/Tone Tutor/app/src/main/res/values/colors.xml" qualifiers=""><color name="md_theme_primary">#6750A4</color><color name="md_theme_onPrimary">#FFFFFF</color><color name="md_theme_primary_container">#EADDFF</color><color name="md_theme_onPrimary_container">#21005D</color><color name="md_theme_secondary">#625B71</color><color name="md_theme_onSecondary">#FFFFFF</color><color name="md_theme_secondary_container">#E8DEF8</color><color name="md_theme_onSecondary_container">#1D192B</color><color name="md_theme_tertiary">#7D5260</color><color name="md_theme_onTertiary">#FFFFFF</color><color name="md_theme_tertiary_container">#FFD8E4</color><color name="md_theme_onTertiary_container">#31111D</color><color name="md_theme_background">#FFFBFE</color><color name="md_theme_onBackground">#1C1B1F</color><color name="md_theme_surface">#FFFBFE</color><color name="md_theme_onSurface">#1C1B1F</color><color name="md_theme_surface_variant">#E7E0EC</color><color name="md_theme_onSurface_variant">#49454F</color><color name="md_theme_inverse_surface">#313033</color><color name="md_theme_inverse_onSurface">#F4EFF4</color><color name="md_theme_error">#B3261E</color><color name="md_theme_onError">#FFFFFF</color><color name="md_theme_error_container">#F9DEDC</color><color name="md_theme_onError_container">#410E0B</color></file><file path="/Users/macmini2/Desktop/Tone Tutor/app/src/main/res/values-night/colors.xml" qualifiers="night-v8"><color name="md_theme_primary_dark">#D0BCFF</color><color name="md_theme_onPrimary_dark">#381E72</color><color name="md_theme_primary_container_dark">#4F378B</color><color name="md_theme_onPrimary_container_dark">#EADDFF</color><color name="md_theme_secondary_dark">#CCC2DC</color><color name="md_theme_onSecondary_dark">#332D41</color><color name="md_theme_secondary_container_dark">#4A4458</color><color name="md_theme_onSecondary_container_dark">#E8DEF8</color><color name="md_theme_tertiary_dark">#EFB8C8</color><color name="md_theme_onTertiary_dark">#492532</color><color name="md_theme_tertiary_container_dark">#633B48</color><color name="md_theme_onTertiary_container_dark">#FFD8E4</color><color name="md_theme_background_dark">#1C1B1F</color><color name="md_theme_onBackground_dark">#E6E1E5</color><color name="md_theme_surface_dark">#1C1B1F</color><color name="md_theme_onSurface_dark">#E6E1E5</color><color name="md_theme_surface_variant_dark">#49454F</color><color name="md_theme_onSurface_variant_dark">#CAC4D0</color><color name="md_theme_inverse_surface_dark">#E6E1E5</color><color name="md_theme_inverse_onSurface_dark">#313033</color><color name="md_theme_error_dark">#F2B8B5</color><color name="md_theme_onError_dark">#601410</color><color name="md_theme_error_container_dark">#8C1D18</color><color name="md_theme_onError_container_dark">#F9DEDC</color></file><file path="/Users/macmini2/Desktop/Tone Tutor/app/src/main/res/values-night/themes.xml" qualifiers="night-v8"><style name="Theme.ToneTutor" parent="Theme.Material3.DayNight.NoActionBar">
+        
+        <item name="colorPrimary">@color/md_theme_primary_dark</item>
+        <item name="colorOnPrimary">@color/md_theme_onPrimary_dark</item>
+        <item name="colorPrimaryContainer">@color/md_theme_primary_container_dark</item>
+        <item name="colorOnPrimaryContainer">@color/md_theme_onPrimary_container_dark</item>
+
+        
+        <item name="colorSecondary">@color/md_theme_secondary_dark</item>
+        <item name="colorOnSecondary">@color/md_theme_onSecondary_dark</item>
+        <item name="colorSecondaryContainer">@color/md_theme_secondary_container_dark</item>
+        <item name="colorOnSecondaryContainer">@color/md_theme_onSecondary_container_dark</item>
+
+        
+        <item name="colorTertiary">@color/md_theme_tertiary_dark</item>
+        <item name="colorOnTertiary">@color/md_theme_onTertiary_dark</item>
+        <item name="colorTertiaryContainer">@color/md_theme_tertiary_container_dark</item>
+        <item name="colorOnTertiaryContainer">@color/md_theme_onTertiary_container_dark</item>
+
+        
+        <item name="colorBackground">@color/md_theme_background_dark</item>
+        <item name="colorOnBackground">@color/md_theme_onBackground_dark</item>
+        <item name="colorSurface">@color/md_theme_surface_dark</item>
+        <item name="colorOnSurface">@color/md_theme_onSurface_dark</item>
+        <item name="colorSurfaceVariant">@color/md_theme_surface_variant_dark</item>
+        <item name="colorOnSurfaceVariant">@color/md_theme_onSurface_variant_dark</item>
+        <item name="colorInverseSurface">@color/md_theme_inverse_surface_dark</item>
+        <item name="colorInverseOnSurface">@color/md_theme_inverse_onSurface_dark</item>
+
+        
+        <item name="colorError">@color/md_theme_error_dark</item>
+        <item name="colorOnError">@color/md_theme_onError_dark</item>
+        <item name="colorErrorContainer">@color/md_theme_error_container_dark</item>
+        <item name="colorOnErrorContainer">@color/md_theme_onError_container_dark</item>
+
+        
+        <item name="android:statusBarColor">@color/md_theme_background_dark</item>
+        <item name="android:navigationBarColor">@color/md_theme_background_dark</item>
+        <item name="android:windowBackground">@color/md_theme_background_dark</item>
+    </style></file></source></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="debug$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/Users/macmini2/Desktop/Tone Tutor/app/src/debug/res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="debug" generated-set="debug$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/Users/macmini2/Desktop/Tone Tutor/app/src/debug/res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/Users/macmini2/Desktop/Tone Tutor/app/build/generated/res/resValues/debug"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated" generated-set="generated$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/Users/macmini2/Desktop/Tone Tutor/app/build/generated/res/resValues/debug"/></dataSet><mergedItems/></merger>

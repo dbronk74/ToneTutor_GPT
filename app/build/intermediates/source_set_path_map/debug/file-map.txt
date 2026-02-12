@@ -1,0 +1,62 @@
+com.tonetutor.app-jetified-startup-runtime-1.1.1-0 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/060a7e5855ffcffeceb57e982f1de059/transformed/jetified-startup-runtime-1.1.1/res
+com.tonetutor.app-jetified-activity-1.9.0-1 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/06f01b4a8fa5e578fbb90a5d5ee1f090/transformed/jetified-activity-1.9.0/res
+com.tonetutor.app-lifecycle-livedata-2.8.3-2 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/12aae85cf3ab3b1b8c1c38c2d79612cb/transformed/lifecycle-livedata-2.8.3/res
+com.tonetutor.app-core-runtime-2.2.0-3 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/16b93a88ffa04b14767f60276ffd5092/transformed/core-runtime-2.2.0/res
+com.tonetutor.app-jetified-animation-release-4 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/186f53ecf437ec61519d68cf4dc6db5b/transformed/jetified-animation-release/res
+com.tonetutor.app-jetified-foundation-layout-release-5 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/1de9e3ea6d76fc4fa9085a69c59763ce/transformed/jetified-foundation-layout-release/res
+com.tonetutor.app-jetified-material-icons-core-release-6 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/1e30c5cae481ee1d38a1544f91640564/transformed/jetified-material-icons-core-release/res
+com.tonetutor.app-jetified-ui-text-release-7 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/2375e7c744bdfa6e19673f1b8f3e8eb9/transformed/jetified-ui-text-release/res
+com.tonetutor.app-jetified-material3-release-8 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/26773e8ec8b0620af7be1218d817135c/transformed/jetified-material3-release/res
+com.tonetutor.app-jetified-ui-util-release-9 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/314ecb0101447e41bb0c5fdc2c3a5c6e/transformed/jetified-ui-util-release/res
+com.tonetutor.app-jetified-lifecycle-viewmodel-savedstate-2.8.3-10 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/31af23357938c81d59c83701cf47a5c7/transformed/jetified-lifecycle-viewmodel-savedstate-2.8.3/res
+com.tonetutor.app-jetified-viewpager2-1.0.0-11 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/46c0d4fec8aa030f16f4203d916f0d0b/transformed/jetified-viewpager2-1.0.0/res
+com.tonetutor.app-constraintlayout-2.0.1-12 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/47a65c0719f0b7eb326a99ac937d1711/transformed/constraintlayout-2.0.1/res
+com.tonetutor.app-jetified-core-ktx-1.13.1-13 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/495dd638c99b6a3afb3f61ebc3e6702c/transformed/jetified-core-ktx-1.13.1/res
+com.tonetutor.app-jetified-activity-ktx-1.9.0-14 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/49f9ecde826abce1d0261fd99e3d6795/transformed/jetified-activity-ktx-1.9.0/res
+com.tonetutor.app-jetified-graphics-path-1.0.1-15 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/51f763393f85816dfe8e82953333e816/transformed/jetified-graphics-path-1.0.1/res
+com.tonetutor.app-jetified-runtime-release-16 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/6b455c565e968b1a8a7c8d9dc7506213/transformed/jetified-runtime-release/res
+com.tonetutor.app-jetified-ui-test-manifest-1.7.0-17 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/6f08d032e395bae4fb405e50f82ba2c7/transformed/jetified-ui-test-manifest-1.7.0/res
+com.tonetutor.app-jetified-material-ripple-release-18 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/72c6ca7f1cb3e6e36ef3a3674a3891a7/transformed/jetified-material-ripple-release/res
+com.tonetutor.app-core-1.13.1-19 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/79541e4ae948949d0dc5b604b2c8ce5d/transformed/core-1.13.1/res
+com.tonetutor.app-jetified-animation-core-release-20 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/79963ac8382ab49d436c120cff856341/transformed/jetified-animation-core-release/res
+com.tonetutor.app-transition-1.2.0-21 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/852dfe85dd215d38ae865d7787e3b881/transformed/transition-1.2.0/res
+com.tonetutor.app-jetified-lifecycle-viewmodel-release-22 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/86a4d301ea930407d68308fed2a504a4/transformed/jetified-lifecycle-viewmodel-release/res
+com.tonetutor.app-jetified-appcompat-resources-1.6.1-23 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/88b814803bb78f1754c70408f7314471/transformed/jetified-appcompat-resources-1.6.1/res
+com.tonetutor.app-jetified-emoji2-1.3.0-24 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/89741426b9ea2ab80b7be2f30cab017f/transformed/jetified-emoji2-1.3.0/res
+com.tonetutor.app-appcompat-1.6.1-25 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/8b78596945d728fec3f37b885aeefec1/transformed/appcompat-1.6.1/res
+com.tonetutor.app-jetified-ui-tooling-data-release-26 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/955857ae86de05c32e57183686963759/transformed/jetified-ui-tooling-data-release/res
+com.tonetutor.app-jetified-ui-release-27 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/96d4dc2ecc8f5e46ac5512b0463b5b33/transformed/jetified-ui-release/res
+com.tonetutor.app-coordinatorlayout-1.1.0-28 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/96e654e3d6b2f63f48cd399b5eabf880/transformed/coordinatorlayout-1.1.0/res
+com.tonetutor.app-jetified-activity-compose-1.9.0-29 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/9d36ffcb0ad68cbe37b5b41db71de520/transformed/jetified-activity-compose-1.9.0/res
+com.tonetutor.app-jetified-runtime-saveable-release-30 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/a20421b77a78f3f1eb3bc75f4591fd6a/transformed/jetified-runtime-saveable-release/res
+com.tonetutor.app-cardview-1.0.0-31 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/b67f8b3bd2e06f5a5ce916dec138b87d/transformed/cardview-1.0.0/res
+com.tonetutor.app-jetified-ui-unit-release-32 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/bf4c26363093578630427dd4b8a7c975/transformed/jetified-ui-unit-release/res
+com.tonetutor.app-fragment-1.3.6-33 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/c24640ff8ba27e0c11015f1b620ed12d/transformed/fragment-1.3.6/res
+com.tonetutor.app-jetified-ui-graphics-release-34 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/c321accf7c3e5ea6b1d7686ac98dbd64/transformed/jetified-ui-graphics-release/res
+com.tonetutor.app-jetified-lifecycle-runtime-ktx-release-35 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/c4e1779e5fea3b273f9f914039d069c4/transformed/jetified-lifecycle-runtime-ktx-release/res
+com.tonetutor.app-jetified-emoji2-views-helper-1.3.0-36 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/d61bb72e9584dbdc5998c1945282a741/transformed/jetified-emoji2-views-helper-1.3.0/res
+com.tonetutor.app-jetified-ui-tooling-preview-release-37 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/db0a4a2285a33f6f93ef8c9198fd82ed/transformed/jetified-ui-tooling-preview-release/res
+com.tonetutor.app-jetified-lifecycle-process-2.8.3-38 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/dcdd2da341eed0a627456b8e20bf0a60/transformed/jetified-lifecycle-process-2.8.3/res
+com.tonetutor.app-jetified-annotation-experimental-1.4.0-39 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/dd620d08d28dccec9b4e7a445064320a/transformed/jetified-annotation-experimental-1.4.0/res
+com.tonetutor.app-drawerlayout-1.1.1-40 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/e0a6c445b49a61ee7c4e193ec67000b8/transformed/drawerlayout-1.1.1/res
+com.tonetutor.app-jetified-lifecycle-runtime-release-41 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/e169c99bf24ba62969a511babe99fc34/transformed/jetified-lifecycle-runtime-release/res
+com.tonetutor.app-jetified-savedstate-ktx-1.2.1-42 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/e413a0584b6a73dafca34998b7765baf/transformed/jetified-savedstate-ktx-1.2.1/res
+com.tonetutor.app-material-1.10.0-43 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/e5c1d7c6209f50f46037b2559497536a/transformed/material-1.10.0/res
+com.tonetutor.app-jetified-material-release-44 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/e8560e3555b8b565880ffaf63b30cd50/transformed/jetified-material-release/res
+com.tonetutor.app-jetified-lifecycle-runtime-compose-release-45 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/ed37d031acb5c2340adf64f37a48d61f/transformed/jetified-lifecycle-runtime-compose-release/res
+com.tonetutor.app-jetified-savedstate-1.2.1-46 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/ee092c29cf8b99780711e15388e2ccc0/transformed/jetified-savedstate-1.2.1/res
+com.tonetutor.app-jetified-lifecycle-livedata-core-ktx-2.8.3-47 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/f00b14b49a83b01332b3a8c22fd9e200/transformed/jetified-lifecycle-livedata-core-ktx-2.8.3/res
+com.tonetutor.app-jetified-customview-poolingcontainer-1.0.0-48 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/f2dd75a0c41e0eee12ea7a80134788d4/transformed/jetified-customview-poolingcontainer-1.0.0/res
+com.tonetutor.app-jetified-foundation-release-49 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/f3aad832acc13eeda11a52708827ce6a/transformed/jetified-foundation-release/res
+com.tonetutor.app-jetified-ui-geometry-release-50 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/f4862087652aa3d48323ca30b4c6a751/transformed/jetified-ui-geometry-release/res
+com.tonetutor.app-recyclerview-1.1.0-51 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/f5f1219a233a6763297c64e7a2085e79/transformed/recyclerview-1.1.0/res
+com.tonetutor.app-jetified-lifecycle-viewmodel-ktx-2.8.3-52 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/f97fafe27ff6f1aaa8dec0262441296b/transformed/jetified-lifecycle-viewmodel-ktx-2.8.3/res
+com.tonetutor.app-jetified-ui-tooling-release-53 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/fd4d652fb2c8068478129cdd19efdfb4/transformed/jetified-ui-tooling-release/res
+com.tonetutor.app-jetified-profileinstaller-1.3.1-54 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/fdf04694ccd5a7e9e7e78c308720edd3/transformed/jetified-profileinstaller-1.3.1/res
+com.tonetutor.app-lifecycle-livedata-core-2.8.3-55 /Users/macmini2/.gradle/caches/9.0-milestone-1/transforms/ffd71dbee1d0411175bb710a87144167/transformed/lifecycle-livedata-core-2.8.3/res
+com.tonetutor.app-resValues-56 /Users/macmini2/Desktop/Tone Tutor/app/build/generated/res/resValues/debug
+com.tonetutor.app-packageDebugResources-57 /Users/macmini2/Desktop/Tone Tutor/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.tonetutor.app-packageDebugResources-58 /Users/macmini2/Desktop/Tone Tutor/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.tonetutor.app-merged_res-59 /Users/macmini2/Desktop/Tone Tutor/app/build/intermediates/merged_res/debug
+com.tonetutor.app-debug-60 /Users/macmini2/Desktop/Tone Tutor/app/src/debug/res
+com.tonetutor.app-main-61 /Users/macmini2/Desktop/Tone Tutor/app/src/main/res
